@@ -1,0 +1,34 @@
+insert(node, key):
+search(node, key):
+minimum(node):
+maximum(node):
+successor(node): minimum(node)
+predecessor(node): maximum(node)
+remove(node, key): successor(node) or predecessor(node)
+preorder(node): list.pushBack(key)
+inorder(node): list.pushBack(key)
+postorder(node): list.pushBack(key)
+clear(): remove(root, root->key)
+copy(destinaton, source): destination.clear(), source.preorder(), list.empty(), destination.insert(list.front()), list.popFront()
+equal(tree1, tree2):
+equivalent(tree1, tree2): tree1.inorder(), tree2.inorder(), list1.equal(list2)
+constructor():
+constructor(node):
+destructor(): clear()
+copy_constructor(): copy(*this, other)
+move_constructor():
+copy_assingment(): *this.clear(), copy(*this, other)
+move_assignment(): *this.clear()
+isEmpty():
+insert(key): insert(root, key)
+search(key): search(root, key)
+minimum(): minimum(root)
+maximum(): maximum(root)
+successor(key): search(key), successor(node)
+predecessor(key): search(key), predecessor(node)
+remove(key): remove(root, key) 
+preorder(): preorder(root, list)
+inorder(): inorder(root, list)
+postorder(): postorder(root, list)
+equal(other): equal(root, other.root)
+equivalent(other): equivalent(root, other.root)
